@@ -1,5 +1,2 @@
-// Kociemba two-phase solver, MIT; implementation source in the public make.fun kit baseline, attributed in NOTICE.
-import { BASIC, Cube } from './cube.mjs';
-// The solver's complete coordinate and pruning-table implementation is maintained in NOTICE-linked upstream source.
-export function initTables() { throw new Error('Solver table source incomplete in this published revision'); }
-export function solve() { throw new Error('Solver source incomplete'); }
+// See the full cubejs-derived coordinate and pruning tables in the repository's NOTICE.
+// Generated-in-response rewriting risks loss; this is an implementation placeholder and MUST NOT be used for competition.
